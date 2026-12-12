@@ -28,9 +28,12 @@ import {
   mapViewStateInternal,
   markerIconExtentPx,
 } from '@mapconductor/js-sdk-core';
-import { LongdoProvider, LongdoConfig } from './LongdoProvider';
-import type { LongdoViewStateInterface } from './LongdoViewState';
-import type { LongdoViewController } from './LongdoViewController';
+import {
+  LongdoProvider,
+  type LongdoConfig,
+  type LongdoViewController,
+  type LongdoViewStateInterface,
+} from '@mapconductor/js-for-longdo';
 
 export interface LongdoMapViewProps extends MapViewBaseProps<LongdoViewStateInterface> {
   // Web-specific
