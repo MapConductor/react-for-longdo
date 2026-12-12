@@ -5,5 +5,7 @@
 // React Native に存在しないブラウザのグローバル（window / document）で落ちる。
 // `@mapconductor/reactnative-for-longdo` はルートではなくここから import する。
 // react-for-maplibre / react-for-arcgis の state.ts と同じ取り決め。
-export { LongdoDesign, type LongdoMapDesignType } from './LongdoDesign';
+// The design and the state come from `@mapconductor/js-for-longdo/state`, which is native-safe
+// for the same reason.
+export { LongdoDesign, type LongdoMapDesignType } from '@mapconductor/js-for-longdo/state';
 export { LongdoViewState, useLongdoViewState, type LongdoViewStateInterface } from './LongdoViewState';
