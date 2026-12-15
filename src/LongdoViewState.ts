@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useObservedMapViewState } from '@mapconductor/js-sdk-react/internal';
 import {
   LongdoViewState,
   type LongdoViewStateInterface,
@@ -12,5 +13,6 @@ export type { LongdoViewStateInterface, LongdoViewStateParams };
 
 export function useLongdoViewState(params: LongdoViewStateParams = {}): LongdoViewStateInterface {
   const [state] = useState(() => new LongdoViewState(params));
+  useObservedMapViewState(state);
   return state;
 }
